@@ -1,4 +1,4 @@
-### Banking v0.1
+### Banking v0.2
 
 ## Discounts for clients
 * 1% for more than $999.99
