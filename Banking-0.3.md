@@ -6,7 +6,7 @@
 * membership accounts are offered only for adult customers above 21 age with transactions amount 10 and more;
 * 1%, 5%, 10% discounts are offered only for membership accounts according to discount rates;
 * discounts are provided if number of items in a single transaction is 3 or more;
-* transactions from customers under age 12 are not accepted (user should get a notification).
+* transactions from customers under age 12 are not accepted.
 
 ## Discounts for member accounts
 * 1% for $100 and more
@@ -15,10 +15,11 @@
 
 ***
 
-## testability
+## Testability
+Run program:
 `ruby run.rb`
 
-Message format:
+Output message format:
 ```
 Customer service: [true|false] (Bool)
 Offer membership: [true|false] (Bool)
