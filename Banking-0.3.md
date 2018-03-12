@@ -23,5 +23,5 @@ Output message format:
 ```
 Customer service: [true|false] (Bool)
 Offer membership: [true|false] (Bool)
-Discount rate: [rate] (Float)
+Discount rate: [rate|false] (Float, Bool)
 ```
