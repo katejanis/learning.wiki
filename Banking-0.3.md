@@ -1,7 +1,7 @@
 ### Banking v0.3
 
 ## Requirements
-* adult customers get no discount for transactions that are $999.99 or less;
+* adult customers get no discount for transactions that are $99.99 or less;
 * teenagers get 3% discount only for transactions up to $99.99;
 * membership accounts are offered only for adult customers above 21 age with 10 or more previous transactions; 
 * 1%, 5%, 10% discounts are offered only for membership accounts according to discount rates;
