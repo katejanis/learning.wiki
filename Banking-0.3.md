@@ -6,8 +6,8 @@
 * membership accounts are offered only for adult customers above 21 age with 10 or more previous transactions; 
 * 1%, 5%, 10% discounts are offered only for membership accounts according to discount rates;
 * discounts are provided only if number of items processed in a single transaction is 3 or more;
-* transactions from customers under age 12 are not accepted.
-* no discounts are provided for transactions from customers aged 20
+* transactions from customers under age 12 are not accepted;
+* no discounts are provided for transactions from customers aged 20.
 
 ## Discounts for member accounts
 * 1% for $100 and more
